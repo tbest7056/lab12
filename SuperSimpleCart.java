@@ -1,0 +1,33 @@
+import java.util.Scanner;
+public class SuperSimpleCart {  public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+        System.out.print("enter name of item 1: ");
+        String name1 = sc.nextLine();
+        System.out.print("enter price of " + name1 + ": ");
+        double price1 = sc.nextDouble();
+        System.out.print("enter quantity of " + name1 + ": ");
+        int qty1 = sc.nextInt();
+        sc.nextLine();
+        double total1 = price1 * qty1;
+        System.out.println("total for " + name1 + ": $" + total1);
+        System.out.print("enter name of item 2: ");
+        String name2 = sc.nextLine();
+        System.out.print("enter price of " + name2 + ": ");
+        double price2 = sc.nextDouble();
+        System.out.print("enter quantity of " + name2 + ": ");
+        int qty2 = sc.nextInt();
+        sc.nextLine();
+        double total2 = price2 * qty2;
+        System.out.println("total for " + name2 + ": $" + total2);
+        System.out.print("enter name of item 3: ");
+        String name3 = sc.nextLine();
+        System.out.print("enter price of " + name3 + ": ");
+        double price3 = sc.nextDouble();
+        System.out.print("enter quantity of " + name3 + ": ");
+        int qty3 = sc.nextInt();
+        double total3 = price3 * qty3;
+        System.out.println("total for " + name3 + ": $" + total3);
+        double cartTotal = total1 + total2 + total3;
+        System.out.println("final cart total: $" + cartTotal);
+        sc.close();
+    }
+}
